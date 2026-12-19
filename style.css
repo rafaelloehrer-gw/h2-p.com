@@ -84,8 +84,7 @@ h3, p { margin: 0; }
 .nav { display: flex; align-items: center; gap: max(18px, 1.97vw); }
 .nav-home {
   font-size: max(15px, 1.345vw); line-height: 1.5; color: var(--navy);
-  text-decoration: none; padding: .1em 0;
-  background: linear-gradient(currentColor, currentColor) left bottom / 100% 1px no-repeat;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em;
 }
 
 /* Shared */
